@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">PortalRegistrasiAsistenLabKomputer</string>
+    <string-array name="study_programs">
+        <item>Teknik Informatika</item>
+        <item>Sistem Informasi</item>
+        <item>Teknik Elektro</item>
+        <item>Pendidikan Dokter</item>
+    </string-array>
+    <string name="title_registration">Formulir Registrasi</string>
+    <string name="subtitle_registration">Silakan isi data diri Anda dengan lengkap dan benar.</string>
+    <string name="hint_full_name">Nama Lengkap</string>
+    <string name="hint_nim">Nomor Induk Mahasiswa (NIM)</string>
+    <string name="label_study_program">Program Studi</string>
+    <string name="label_gender">Jenis Kelamin</string>
+    <string name="label_hobbies">Hobi</string>
+    <string name="male">Laki-laki</string>
+    <string name="female">Perempuan</string>
+    <string name="hobby_coding">Coding / Programming</string>
+    <string name="hobby_photography">Fotografi</string>
+    <string name="hobby_gaming">Gaming</string>
+    <string name="btn_show_profile">Tampilkan Profil</string>
+    <string name="title_profile_card">KARTU MAHASISWA</string>
+</resources>

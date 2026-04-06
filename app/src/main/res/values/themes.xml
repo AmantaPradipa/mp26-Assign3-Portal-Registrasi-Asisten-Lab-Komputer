@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PortalRegistrasiAsistenLabKomputer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorSecondary">@color/secondaryColor</item>
+        <item name="android:colorBackground">@color/backgroundColor</item>
+    </style>
+
+    <style name="Theme.PortalRegistrasiAsistenLabKomputer" parent="Base.Theme.PortalRegistrasiAsistenLabKomputer" />
+</resources>
